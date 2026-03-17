@@ -1,4 +1,12 @@
-<<<<<<< HEAD
+**Points to remember**
+- install the leatest node js
+- project name: React_TextMod
+- select the framework: react
+- select a variant: javascript
+- to start the project: npm run dev
+- for react router dom: npm install react-router-dom
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -16,5 +24,3 @@ The React Compiler is not enabled on this template because of its impact on dev 
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
 =======
-# React_TextModApp
->>>>>>> 1a1d90d0a51abed097de3617b5e51dc884fc99aa
